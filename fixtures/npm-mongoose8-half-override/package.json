@@ -1,0 +1,1 @@
+{"name":"npm-half","private":true,"version":"1.0.0","dependencies":{"mongoose":"8.24.15"},"overrides":{"mongoose":{"mongodb":"7.10.1"}}}

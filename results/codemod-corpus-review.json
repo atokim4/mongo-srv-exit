@@ -1,0 +1,658 @@
+{
+  "hunks": [
+    {
+      "repo": "AlinaZolotavina/znac-api",
+      "file": "models/photo.js",
+      "line": 40,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "validate hook only calls this.invalidate() then a trailing unconditional next(); removing param and next() is identical (sync return, invalidation errors still surface)."
+    },
+    {
+      "repo": "AlinaZolotavina/znac-api",
+      "file": "models/photo.js",
+      "line": 55,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same hook: removal of trailing next() only."
+    },
+    {
+      "repo": "AlinaZolotavina/znac-api",
+      "file": "models/post.js",
+      "line": 76,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync validate hook: field normalisation + invalidate, trailing next() only; equivalent."
+    },
+    {
+      "repo": "AlinaZolotavina/znac-api",
+      "file": "models/post.js",
+      "line": 91,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same hook: removal of trailing next() only."
+    },
+    {
+      "repo": "AlinaZolotavina/znac-api",
+      "file": "services/emailChangeService.js",
+      "line": 219,
+      "kind": "update-pipeline",
+      "verdict": "correct",
+      "why": "Update arg is an array pipeline; adding updatePipeline:true keeps other options and is accepted by Mongoose 8 too, so the call keeps working on 9 exactly as on 8. All pipeline updates in this file are covered."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/services/guests.service.ts",
+      "line": 1,
+      "kind": "filterquery",
+      "verdict": "correct",
+      "why": "Type-only rename FilterQuery -> QueryFilter; erased at runtime, no behavioural change (QueryFilter's stricter typing could surface TS errors at compile time, but that is the v9 type change itself, not this rewrite)."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/services/guests.service.ts",
+      "line": 15,
+      "kind": "filterquery",
+      "verdict": "correct",
+      "why": "Type-only rename FilterQuery -> QueryFilter; erased at runtime, no behavioural change (QueryFilter's stricter typing could surface TS errors at compile time, but that is the v9 type change itself, not this rewrite)."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/services/reviews.service.ts",
+      "line": 1,
+      "kind": "filterquery",
+      "verdict": "correct",
+      "why": "Type-only rename FilterQuery -> QueryFilter; erased at runtime, no behavioural change (QueryFilter's stricter typing could surface TS errors at compile time, but that is the v9 type change itself, not this rewrite)."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/booking.model.ts",
+      "line": 136,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async /^find/ hook: populate, await updateMany (does not re-trigger /^find/), populate, trailing next(). Hook was already awaited as a promise; dropping next() is equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/booking.model.ts",
+      "line": 164,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same hook: trailing next() removed."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/bookmark.model.ts",
+      "line": 57,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async save hook that throws AppError (rejection) on missing tour, else trailing next(); throw->rejection is an error on both versions; equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/bookmark.model.ts",
+      "line": 67,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same hook (trailing next() removed); hunk also contains the /^find/ hook rewritten at line 80, which is sync populate + trailing next(): equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/bookmark.model.ts",
+      "line": 80,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync /^find/ hook: this.populate('cabin'); trailing next() removed; equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/guest.model.ts",
+      "line": 135,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async save hook; 'return next()' -> 'return;' in both early exits, trailing next() dropped; all paths were success paths after awaited work; equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/guest.model.ts",
+      "line": 148,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Same hook: early-return paths 'return next()' -> 'return;' and trailing next() removed; equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/guest.model.ts",
+      "line": 169,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync /^find/ hook adding filter/select; trailing next() removed; equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/post.model.ts",
+      "line": 183,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Two sync query hooks (find, findOne) chaining populate; trailing next() removed; equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/review.model.ts",
+      "line": 106,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync /^find/ populate hook; trailing next() removed; equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/user.model.ts",
+      "line": 86,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async save hook; same structure as guest.model: return next() -> return; trailing next() dropped; equivalent."
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "file": "src/api/database/models/user.model.ts",
+      "line": 101,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Rest of save hook (early returns) plus sync /^find/ select('-__v') hook; all next() calls were no-arg success; equivalent."
+    },
+    {
+      "repo": "BOXPREMIER/boxpremier-server",
+      "file": "src/models/SubscriptionPlanModel.js",
+      "line": 31,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "BOXPREMIER/boxpremier-server",
+      "file": "src/models/UserModel.js",
+      "line": 41,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "Chi-G/Quill",
+      "file": "backend/src/models/user.model.ts",
+      "line": 66,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "EdwarSuarezQ/SGTM-BackEnd",
+      "file": "src/models/Almacen.js",
+      "line": 15,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "EdwarSuarezQ/SGTM-BackEnd",
+      "file": "src/models/Embarcacion.js",
+      "line": 18,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "EdwarSuarezQ/SGTM-BackEnd",
+      "file": "src/models/Factura.js",
+      "line": 40,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "EdwarSuarezQ/SGTM-BackEnd",
+      "file": "src/models/Personal.js",
+      "line": 23,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "EdwarSuarezQ/SGTM-BackEnd",
+      "file": "src/models/Ruta.js",
+      "line": 25,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "EdwarSuarezQ/SGTM-BackEnd",
+      "file": "src/models/Tarea.js",
+      "line": 21,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "EdwarSuarezQ/SGTM-BackEnd",
+      "file": "src/models/User.js",
+      "line": 34,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "FulbertDev-AI/api-traktivo",
+      "file": "src/models/User.js",
+      "line": 28,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "Hpb52brstz/gym-api",
+      "file": "src/models/User.js",
+      "line": 8,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "HugoVS26/mydebts-backend",
+      "file": "src/features/users/models/user.ts",
+      "line": 67,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook 1: sync displayName setter, trailing next() removed: equivalent. Hook 2 (async): return next() -> return; try-path next() -> return; catch next(error as Error) -> 'if (error) throw error as Error;' with no return needed since catch is the last statement. Matches Kareem 8 (truthy error => rejection/error; falsy thrown value e.g. throw undefined => continue on both). Equivalent."
+    },
+    {
+      "repo": "IamSarojtmg/mongodb-api",
+      "file": "models/products.model.js",
+      "line": 31,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync save hook reformatting date; trailing next() only; equivalent."
+    },
+    {
+      "repo": "IamSarojtmg/mongodb-api",
+      "file": "models/products.model.js",
+      "line": 50,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same hook: trailing next() removed."
+    },
+    {
+      "repo": "Kartik8Dwivedi/Mathongo-Task",
+      "file": "src/Models/Chapter.js",
+      "line": 47,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "OyinDee/Icrochet",
+      "file": "src/models/AdminUser.js",
+      "line": 60,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "OyinDee/Icrochet",
+      "file": "src/models/Category.js",
+      "line": 24,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "OyinDee/Icrochet",
+      "file": "src/models/Conversation.js",
+      "line": 80,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "OyinDee/Icrochet",
+      "file": "src/models/Item.js",
+      "line": 88,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "OyinDee/Icrochet",
+      "file": "src/models/Order.js",
+      "line": 114,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "OyinDee/Icrochet",
+      "file": "src/models/Wallet.js",
+      "line": 41,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "Piyussh-22/SafelyRest-Backend",
+      "file": "src/models/house.ts",
+      "line": 77,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async findOneAndDelete hook awaiting deleteFavourites; trailing next() removed; equivalent."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/cart/cart.service.js",
+      "line": 215,
+      "kind": "update-pipeline",
+      "verdict": "correct",
+      "why": "Update arg is an array pipeline; adding updatePipeline:true keeps other options and is accepted by Mongoose 8 too, so the call keeps working on 9 exactly as on 8. All pipeline updates in this file are covered."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/cart/cart.service.js",
+      "line": 310,
+      "kind": "update-pipeline",
+      "verdict": "correct",
+      "why": "Update arg is an array pipeline; adding updatePipeline:true keeps other options and is accepted by Mongoose 8 too, so the call keeps working on 9 exactly as on 8. All pipeline updates in this file are covered."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/customization/customization.service.js",
+      "line": 364,
+      "kind": "update-pipeline",
+      "verdict": "correct",
+      "why": "Update arg is an array pipeline; adding updatePipeline:true keeps other options and is accepted by Mongoose 8 too, so the call keeps working on 9 exactly as on 8. All pipeline updates in this file are covered."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/customization/customOrder.model.js",
+      "line": 183,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync validate hook that only calls this.invalidate(...) and ends with an unconditional next(); dropping param and next() is equivalent."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/customization/customOrder.model.js",
+      "line": 215,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same validate hook: trailing next() removed."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/customization/customRequestQuote.model.js",
+      "line": 74,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync validate hook that only calls this.invalidate(...) and ends with an unconditional next(); dropping param and next() is equivalent."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/customization/customRequestQuote.model.js",
+      "line": 110,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Tail of validate hook: trailing next() removed (equivalent); hunk also contains signature change rejectPolicyQueryMutation(next) -> rejectPolicyQueryMutation(), judged with its body at line 125. The function has no callers other than schema.pre at line 143, so dropping the param is safe."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/customization/customRequestQuote.model.js",
+      "line": 125,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Named query hook rejectPolicyQueryMutation (only used in schema.pre at line 143): both 'return next(new Error(msg))' -> 'throw new Error(msg)' (same message, error on both versions), final next() removed. Sync throw is an error in 9, so protected-path and SENT/ACCEPTED status updates still fail with the same message and other updates proceed. Equivalent."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/payments/payment.model.js",
+      "line": 106,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync validate hook that only calls this.invalidate(...) and ends with an unconditional next(); dropping param and next() is equivalent."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/payments/payment.model.js",
+      "line": 128,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same validate hook: trailing next() removed."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/payments/paymentEvent.model.js",
+      "line": 58,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync validate hook that only calls this.invalidate(...) and ends with an unconditional next(); dropping param and next() is equivalent."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/payments/paymentEvent.model.js",
+      "line": 80,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same validate hook: trailing next() removed."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/recentlyViewed/recentlyViewed.service.js",
+      "line": 27,
+      "kind": "update-pipeline",
+      "verdict": "correct",
+      "why": "Update arg is an array pipeline; adding updatePipeline:true keeps other options and is accepted by Mongoose 8 too, so the call keeps working on 9 exactly as on 8. All pipeline updates in this file are covered."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/shipping/shipment.model.js",
+      "line": 84,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync validate hook that only calls this.invalidate(...) and ends with an unconditional next(); dropping param and next() is equivalent."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/shipping/shipment.model.js",
+      "line": 106,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same validate hook: trailing next() removed."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/wishlist/wishlist.service.js",
+      "line": 95,
+      "kind": "update-pipeline",
+      "verdict": "correct",
+      "why": "Update arg is an array pipeline; adding updatePipeline:true keeps other options and is accepted by Mongoose 8 too, so the call keeps working on 9 exactly as on 8. All pipeline updates in this file are covered."
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "file": "src/modules/wishlist/wishlist.service.js",
+      "line": 151,
+      "kind": "update-pipeline",
+      "verdict": "correct",
+      "why": "Update arg is an array pipeline; adding updatePipeline:true keeps other options and is accepted by Mongoose 8 too, so the call keeps working on 9 exactly as on 8. All pipeline updates in this file are covered."
+    },
+    {
+      "repo": "alexmita04/next-cinema-api",
+      "file": "src/models/ticket.js",
+      "line": 62,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async save hook that awaits Screening lookup and throws ExpressError on bad seat (rejection on both versions); trailing next() removed; equivalent."
+    },
+    {
+      "repo": "alexmita04/next-cinema-api",
+      "file": "src/models/ticket.js",
+      "line": 83,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same hook: trailing next() removed."
+    },
+    {
+      "repo": "alexmita04/next-cinema-api",
+      "file": "src/models/user.js",
+      "line": 75,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async save hook: return next() -> return; trailing next() removed; equivalent."
+    },
+    {
+      "repo": "dixiedream/expressjs",
+      "file": "src/api/models/User.ts",
+      "line": 45,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async named save hook; conditional awaited hash then trailing next(); equivalent."
+    },
+    {
+      "repo": "dixiedream/expressjs",
+      "file": "src/api/models/User.ts",
+      "line": 56,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same hook: trailing next() removed."
+    },
+    {
+      "repo": "jbwp-eu/jsx.book-store.com.pl",
+      "file": "backend/models/userModel.js",
+      "line": 40,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async save hook; original only had 'return next()' on early path and relied on promise resolution otherwise; return; is equivalent."
+    },
+    {
+      "repo": "madhavxchaturvedi/Finance-Data-Processing",
+      "file": "src/models/record.model.js",
+      "line": 65,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync /^find/ soft-delete filter; trailing next() removed; equivalent."
+    },
+    {
+      "repo": "madhavxchaturvedi/Finance-Data-Processing",
+      "file": "src/models/user.model.js",
+      "line": 50,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "miARTre/taskapp",
+      "file": "src/models/user.js",
+      "line": 103,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async save hash hook and document deleteOne hook (awaits Task.deleteMany); trailing next() removed from both; equivalent."
+    },
+    {
+      "repo": "muhsintt777/auth-server",
+      "file": "src/apis/users/user-model.ts",
+      "line": 36,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "muhsintt777/insta-server",
+      "file": "src/apis/posts/posts-model.ts",
+      "line": 33,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "async findOneAndDelete hook with awaited cleanup; trailing next() removed; equivalent."
+    },
+    {
+      "repo": "muhsintt777/insta-server",
+      "file": "src/apis/posts/posts-model.ts",
+      "line": 45,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Second half of same hook: trailing next() removed."
+    },
+    {
+      "repo": "muhsintt777/insta-server",
+      "file": "src/apis/users/user-model.ts",
+      "line": 64,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "nourjalajel7/task-manager-api",
+      "file": "models/usermodels.js",
+      "line": 16,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "salimkh25/movie-reviews-api",
+      "file": "src/modules/movies/movies.service.ts",
+      "line": 1,
+      "kind": "filterquery",
+      "verdict": "correct",
+      "why": "Type-only rename FilterQuery -> QueryFilter; erased at runtime, no behavioural change (QueryFilter's stricter typing could surface TS errors at compile time, but that is the v9 type change itself, not this rewrite)."
+    },
+    {
+      "repo": "salimkh25/movie-reviews-api",
+      "file": "src/modules/movies/movies.service.ts",
+      "line": 43,
+      "kind": "filterquery",
+      "verdict": "correct",
+      "why": "Type-only rename FilterQuery -> QueryFilter; erased at runtime, no behavioural change (QueryFilter's stricter typing could surface TS errors at compile time, but that is the v9 type change itself, not this rewrite)."
+    },
+    {
+      "repo": "sarangpachari/e-commerce-riolabz",
+      "file": "src/models/Product.js",
+      "line": 11,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "'return next(new Error(...))' -> 'throw new Error(...)' (truthy error => validation failure on both), trailing next() removed; equivalent."
+    },
+    {
+      "repo": "sarangpachari/e-commerce-riolabz",
+      "file": "src/models/User.js",
+      "line": 8,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    },
+    {
+      "repo": "vximoraes/comunicacao-escolar-api",
+      "file": "src/models/Group.js",
+      "line": 26,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "'return next(new Error(...))' -> 'throw new Error(...)'; trailing next() removed; equivalent."
+    },
+    {
+      "repo": "vximoraes/comunicacao-escolar-api",
+      "file": "src/models/Route.js",
+      "line": 19,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Sync save hook lowercasing route; trailing next() removed; equivalent."
+    },
+    {
+      "repo": "yvesseraphin/School-MIS",
+      "file": "models/User.js",
+      "line": 32,
+      "kind": "pre-next",
+      "verdict": "correct",
+      "why": "Hook body has no conditional next/error paths; param removed and trailing/early no-arg next() replaced by return/removed; equivalent."
+    }
+  ],
+  "missed": [],
+  "totals": {
+    "correct": 81,
+    "wrong": 0,
+    "unclear": 0
+  }
+}

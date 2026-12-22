@@ -1,0 +1,394 @@
+{
+  "mongoose": "8.24.15",
+  "mongod": "8.3.16",
+  "runs": [
+    {
+      "label": "m7101",
+      "mongodb": "7.10.1",
+      "bson_for_mongoose": "6.10.4",
+      "replica_set": false,
+      "tests_executed": 1105,
+      "passes": 709,
+      "failures": 397,
+      "pending": 3,
+      "hook_failures": 3,
+      "duration_s": 17.9,
+      "top_failure_reasons": [
+        [
+          "Unsupported BSON version, bson types must be from bson 7.x.x",
+          390
+        ],
+        [
+          "The expression evaluated to a falsy value:",
+          2
+        ],
+        [
+          "Could not serialize ns info to BSON",
+          1
+        ],
+        [
+          "5 == 3",
+          1
+        ],
+        [
+          "Catch all #2",
+          1
+        ]
+      ],
+      "failed_tests": [
+        "BigInt MongoDB integration becomes a bigint with lean using useBigInt64",
+        "BigInt MongoDB integration can query with comparison operators",
+        "BigInt MongoDB integration is stored as a long in MongoDB",
+        "BigInt MongoDB integration supports populate()",
+        "Double mongoDB integration $type compatibility is NOT queryable as a BSON Integer in MongoDB if the value is NOT integer",
+        "Double mongoDB integration $type compatibility is queryable as a BSON Double in MongoDB when a non-integer is provided",
+        "Double mongoDB integration $type compatibility is queryable as a BSON Double in MongoDB when an integer is provided",
+        "Double mongoDB integration $type compatibility is queryable as a JS number in MongoDB",
+        "Double mongoDB integration can query with comparison operators",
+        "Double mongoDB integration supports populate()",
+        "Int32 mongoDB integration $type compatibility is NOT queryable as a BSON Double in MongoDB",
+        "Int32 mongoDB integration $type compatibility is queryable as a BSON Int32 in MongoDB",
+        "Int32 mongoDB integration $type compatibility is queryable as a JS number in MongoDB",
+        "Int32 mongoDB integration can query with comparison operators",
+        "Int32 mongoDB integration supports populate()",
+        "aggregate:  Mongo 3.6 options adds hint option",
+        "aggregate:  cursor (gh-3160)",
+        "aggregate:  cursor supports transform option (gh-14331)",
+        "aggregate:  cursor() eachAsync (gh-4300)",
+        "aggregate:  cursor() eachAsync with options (parallel)",
+        "aggregate:  cursor() errors out if schema pre aggregate hook throws an error (gh-15279)",
+        "aggregate:  cursor() with useMongooseAggCursor works (gh-5145) (gh-5394)",
+        "aggregate:  exec \"before each\" hook for \"project\"",
+        "aggregate:  query by document (gh-4866)",
+        "aggregate:  sort by text score (gh-5258)",
+        "collections: capped: skips when setting autoCreate to false (gh-8566)",
+        "connections: .model() passing object literal schemas works",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) `continueOnError` is false by default",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) error includes a property with all the errors when `continueOnError: false`",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) mongoose.syncIndexes(...) accepts `continueOnError`",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) stops as soon as one model fails with `continueOnError: false` (gh-11039)",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) when `continueOnError: true` it will continue to sync indexes even if one model fails",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) when `continueOnError: true` it will return a map of modelNames and their sync results/errors",
+        "connections: connection bulkWrite() ordered (gh-15028)",
+        "connections: connection bulkWrite() unordered (gh-15028)",
+        "connections: connection pool sharing:  saves correctly",
+        "connections: connection pool sharing:  supports removing db (gh-11821)",
+        "connections: connection pool sharing:  updates child dbs lastHeartbeatAt (gh-15635)",
+        "connections: createCollections() should create collections for all models on the connection with the createCollections() function (gh-13300)",
+        "connections: deleteModel()",
+        "connections: openUri (gh-5304) with autoCreate (gh-6489)",
+        "document #invalidate",
+        "document #validate validator should run only once gh-1743",
+        "document #validate validator should run only once per sub-doc gh-1743",
+        "document #validate works (gh-891)",
+        "document #validate works on arrays with both required + custom validator",
+        "document #validate works on arrays with custom validator",
+        "document #validate works on arrays with required",
+        "document $clearModifiedPaths (gh-14268)",
+        "document $clone() (gh-11849)"
+      ]
+    },
+    {
+      "label": "m7101-bson7",
+      "mongodb": "7.10.1",
+      "bson_for_mongoose": "7.4.0",
+      "replica_set": false,
+      "tests_executed": 4185,
+      "passes": 4133,
+      "failures": 4,
+      "pending": 48,
+      "hook_failures": 0,
+      "duration_s": 142.1,
+      "top_failure_reasons": [
+        [
+          "Argument passed in does not match the accepted types",
+          2
+        ],
+        [
+          "The expression evaluated to a falsy value:",
+          1
+        ],
+        [
+          "201",
+          1
+        ]
+      ],
+      "failed_tests": [
+        "Lean Tutorial compare sizes lean vs not lean",
+        "model query casting $elemMatch should cast String to ObjectId in $elemMatch",
+        "model query casting $elemMatch should cast String to ObjectId in $elemMatch inside $not",
+        "mongoose module: isValidObjectId (gh-3823)"
+      ]
+    },
+    {
+      "label": "m780",
+      "mongodb": "7.8.0",
+      "bson_for_mongoose": "6.10.4",
+      "replica_set": false,
+      "tests_executed": 1105,
+      "passes": 709,
+      "failures": 397,
+      "pending": 3,
+      "hook_failures": 3,
+      "duration_s": 14.5,
+      "top_failure_reasons": [
+        [
+          "Unsupported BSON version, bson types must be from bson 7.x.x",
+          390
+        ],
+        [
+          "The expression evaluated to a falsy value:",
+          2
+        ],
+        [
+          "Could not serialize ns info to BSON",
+          1
+        ],
+        [
+          "5 == 3",
+          1
+        ],
+        [
+          "Catch all #2",
+          1
+        ]
+      ],
+      "failed_tests": [
+        "BigInt MongoDB integration becomes a bigint with lean using useBigInt64",
+        "BigInt MongoDB integration can query with comparison operators",
+        "BigInt MongoDB integration is stored as a long in MongoDB",
+        "BigInt MongoDB integration supports populate()",
+        "Double mongoDB integration $type compatibility is NOT queryable as a BSON Integer in MongoDB if the value is NOT integer",
+        "Double mongoDB integration $type compatibility is queryable as a BSON Double in MongoDB when a non-integer is provided",
+        "Double mongoDB integration $type compatibility is queryable as a BSON Double in MongoDB when an integer is provided",
+        "Double mongoDB integration $type compatibility is queryable as a JS number in MongoDB",
+        "Double mongoDB integration can query with comparison operators",
+        "Double mongoDB integration supports populate()",
+        "Int32 mongoDB integration $type compatibility is NOT queryable as a BSON Double in MongoDB",
+        "Int32 mongoDB integration $type compatibility is queryable as a BSON Int32 in MongoDB",
+        "Int32 mongoDB integration $type compatibility is queryable as a JS number in MongoDB",
+        "Int32 mongoDB integration can query with comparison operators",
+        "Int32 mongoDB integration supports populate()",
+        "aggregate:  Mongo 3.6 options adds hint option",
+        "aggregate:  cursor (gh-3160)",
+        "aggregate:  cursor supports transform option (gh-14331)",
+        "aggregate:  cursor() eachAsync (gh-4300)",
+        "aggregate:  cursor() eachAsync with options (parallel)",
+        "aggregate:  cursor() errors out if schema pre aggregate hook throws an error (gh-15279)",
+        "aggregate:  cursor() with useMongooseAggCursor works (gh-5145) (gh-5394)",
+        "aggregate:  exec \"before each\" hook for \"project\"",
+        "aggregate:  query by document (gh-4866)",
+        "aggregate:  sort by text score (gh-5258)",
+        "collections: capped: skips when setting autoCreate to false (gh-8566)",
+        "connections: .model() passing object literal schemas works",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) `continueOnError` is false by default",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) error includes a property with all the errors when `continueOnError: false`",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) mongoose.syncIndexes(...) accepts `continueOnError`",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) stops as soon as one model fails with `continueOnError: false` (gh-11039)",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) when `continueOnError: true` it will continue to sync indexes even if one model fails",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) when `continueOnError: true` it will return a map of modelNames and their sync results/errors",
+        "connections: connection bulkWrite() ordered (gh-15028)",
+        "connections: connection bulkWrite() unordered (gh-15028)",
+        "connections: connection pool sharing:  saves correctly",
+        "connections: connection pool sharing:  supports removing db (gh-11821)",
+        "connections: connection pool sharing:  updates child dbs lastHeartbeatAt (gh-15635)",
+        "connections: createCollections() should create collections for all models on the connection with the createCollections() function (gh-13300)",
+        "connections: deleteModel()",
+        "connections: openUri (gh-5304) with autoCreate (gh-6489)",
+        "document #invalidate",
+        "document #validate validator should run only once gh-1743",
+        "document #validate validator should run only once per sub-doc gh-1743",
+        "document #validate works (gh-891)",
+        "document #validate works on arrays with both required + custom validator",
+        "document #validate works on arrays with custom validator",
+        "document #validate works on arrays with required",
+        "document $clearModifiedPaths (gh-14268)",
+        "document $clone() (gh-11849)"
+      ]
+    },
+    {
+      "label": "m780-bson7",
+      "mongodb": "7.8.0",
+      "bson_for_mongoose": "7.4.0",
+      "replica_set": false,
+      "tests_executed": 4185,
+      "passes": 4133,
+      "failures": 4,
+      "pending": 48,
+      "hook_failures": 0,
+      "duration_s": 90.8,
+      "top_failure_reasons": [
+        [
+          "Argument passed in does not match the accepted types",
+          2
+        ],
+        [
+          "The expression evaluated to a falsy value:",
+          1
+        ],
+        [
+          "201",
+          1
+        ]
+      ],
+      "failed_tests": [
+        "Lean Tutorial compare sizes lean vs not lean",
+        "model query casting $elemMatch should cast String to ObjectId in $elemMatch",
+        "model query casting $elemMatch should cast String to ObjectId in $elemMatch inside $not",
+        "mongoose module: isValidObjectId (gh-3823)"
+      ]
+    },
+    {
+      "label": "rs-m7101",
+      "mongodb": "7.10.1",
+      "bson_for_mongoose": "6.10.4",
+      "replica_set": true,
+      "tests_executed": 1105,
+      "passes": 711,
+      "failures": 396,
+      "pending": 2,
+      "hook_failures": 3,
+      "duration_s": 20.7,
+      "top_failure_reasons": [
+        [
+          "Unsupported BSON version, bson types must be from bson 7.x.x",
+          390
+        ],
+        [
+          "The expression evaluated to a falsy value:",
+          2
+        ],
+        [
+          "Could not serialize ns info to BSON",
+          1
+        ],
+        [
+          "Catch all #2",
+          1
+        ],
+        [
+          "'The expression evaluated to a falsy value:\\n' +",
+          1
+        ]
+      ],
+      "failed_tests": [
+        "BigInt MongoDB integration becomes a bigint with lean using useBigInt64",
+        "BigInt MongoDB integration can query with comparison operators",
+        "BigInt MongoDB integration is stored as a long in MongoDB",
+        "BigInt MongoDB integration supports populate()",
+        "Double mongoDB integration $type compatibility is NOT queryable as a BSON Integer in MongoDB if the value is NOT integer",
+        "Double mongoDB integration $type compatibility is queryable as a BSON Double in MongoDB when a non-integer is provided",
+        "Double mongoDB integration $type compatibility is queryable as a BSON Double in MongoDB when an integer is provided",
+        "Double mongoDB integration $type compatibility is queryable as a JS number in MongoDB",
+        "Double mongoDB integration can query with comparison operators",
+        "Double mongoDB integration supports populate()",
+        "Int32 mongoDB integration $type compatibility is NOT queryable as a BSON Double in MongoDB",
+        "Int32 mongoDB integration $type compatibility is queryable as a BSON Int32 in MongoDB",
+        "Int32 mongoDB integration $type compatibility is queryable as a JS number in MongoDB",
+        "Int32 mongoDB integration can query with comparison operators",
+        "Int32 mongoDB integration supports populate()",
+        "aggregate:  Mongo 3.6 options adds hint option",
+        "aggregate:  cursor (gh-3160)",
+        "aggregate:  cursor supports transform option (gh-14331)",
+        "aggregate:  cursor() eachAsync (gh-4300)",
+        "aggregate:  cursor() eachAsync with options (parallel)",
+        "aggregate:  cursor() errors out if schema pre aggregate hook throws an error (gh-15279)",
+        "aggregate:  cursor() with useMongooseAggCursor works (gh-5145) (gh-5394)",
+        "aggregate:  exec \"before each\" hook for \"project\"",
+        "aggregate:  query by document (gh-4866)",
+        "aggregate:  sort by text score (gh-5258)",
+        "collections: capped: skips when setting autoCreate to false (gh-8566)",
+        "connections: .model() passing object literal schemas works",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) `continueOnError` is false by default",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) error includes a property with all the errors when `continueOnError: false`",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) mongoose.syncIndexes(...) accepts `continueOnError`",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) stops as soon as one model fails with `continueOnError: false` (gh-11039)",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) when `continueOnError: true` it will continue to sync indexes even if one model fails",
+        "connections: Connection#syncIndexes() (gh-10893) (gh-11039) when `continueOnError: true` it will return a map of modelNames and their sync results/errors",
+        "connections: connection bulkWrite() ordered (gh-15028)",
+        "connections: connection bulkWrite() unordered (gh-15028)",
+        "connections: connection pool sharing:  saves correctly",
+        "connections: connection pool sharing:  supports removing db (gh-11821)",
+        "connections: connection pool sharing:  updates child dbs lastHeartbeatAt (gh-15635)",
+        "connections: deleteModel()",
+        "connections: openUri (gh-5304) with autoCreate (gh-6489)",
+        "document #invalidate",
+        "document #validate validator should run only once gh-1743",
+        "document #validate validator should run only once per sub-doc gh-1743",
+        "document #validate works (gh-891)",
+        "document #validate works on arrays with both required + custom validator",
+        "document #validate works on arrays with custom validator",
+        "document #validate works on arrays with required",
+        "document $clearModifiedPaths (gh-14268)",
+        "document $clone() (gh-11849)",
+        "document $clone() does not leak state to the original document modifying a primitive array on the cloned document does not mark the original as modified"
+      ]
+    },
+    {
+      "label": "rs-m7101-bson7",
+      "mongodb": "7.10.1",
+      "bson_for_mongoose": "7.4.0",
+      "replica_set": true,
+      "tests_executed": 4185,
+      "passes": 4166,
+      "failures": 6,
+      "pending": 13,
+      "hook_failures": 0,
+      "duration_s": 151.9,
+      "top_failure_reasons": [
+        [
+          "Argument passed in does not match the accepted types",
+          2
+        ],
+        [
+          "BSON field '$changeStream.hydrate' is an unknown field.",
+          2
+        ],
+        [
+          "The expression evaluated to a falsy value:",
+          1
+        ],
+        [
+          "202",
+          1
+        ]
+      ],
+      "failed_tests": [
+        "Lean Tutorial compare sizes lean vs not lean",
+        "Model bug fixes 3.6 features watch() fullDocument (gh-11936)",
+        "Model bug fixes 3.6 features watch() fullDocument with immediate watcher and hydrate (gh-14049)",
+        "model query casting $elemMatch should cast String to ObjectId in $elemMatch",
+        "model query casting $elemMatch should cast String to ObjectId in $elemMatch inside $not",
+        "mongoose module: isValidObjectId (gh-3823)"
+      ]
+    },
+    {
+      "label": "rs-stock",
+      "mongodb": "6.20.0",
+      "bson_for_mongoose": "6.10.4",
+      "replica_set": true,
+      "tests_executed": 4185,
+      "passes": 4172,
+      "failures": 0,
+      "pending": 13,
+      "hook_failures": 0,
+      "duration_s": 153.5,
+      "top_failure_reasons": [],
+      "failed_tests": []
+    },
+    {
+      "label": "stock",
+      "mongodb": "6.20.0",
+      "bson_for_mongoose": "6.10.4",
+      "replica_set": false,
+      "tests_executed": 4185,
+      "passes": 4137,
+      "failures": 0,
+      "pending": 48,
+      "hook_failures": 0,
+      "duration_s": 83.5,
+      "top_failure_reasons": [],
+      "failed_tests": []
+    }
+  ]
+}

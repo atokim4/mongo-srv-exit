@@ -1,0 +1,33 @@
+
+== app: mongoose 8.24.15 stock
+ok   driver version -> 6.20.0
+ok   create -> saved
+ok   insertMany + populate -> a
+ok   findById(string) -> a
+ok   updateOne $push -> 1
+ok   aggregate $lookup -> 1
+ok   new Types.ObjectId(1700000000) -> 6553f1003cb3b99b3688647c
+ok   isValidObjectId(42) -> true
+
+
+== app: overrides {mongodb 7.10.1, bson 7.4.0}
+ok   driver version -> 7.10.1
+ok   create -> saved
+ok   insertMany + populate -> a
+ok   findById(string) -> a
+ok   updateOne $push -> 1
+ok   aggregate $lookup -> 1
+FAIL new Types.ObjectId(1700000000) -> BSONError: Argument passed in does not match the accepted types
+ok   isValidObjectId(42) -> false
+
+
+== app: overrides {mongodb 7.10.1} only
+ok   driver version -> 7.10.1
+FAIL create -> BSONVersionError: Unsupported BSON version, bson types must be from bson 7.x.x
+FAIL insertMany + populate -> BSONVersionError: Unsupported BSON version, bson types must be from bson 7.x.x
+FAIL findById(string) -> CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Author"
+ok   updateOne $push -> 0
+FAIL aggregate $lookup -> TypeError: Cannot read properties of undefined (reading 'a')
+ok   new Types.ObjectId(1700000000) -> 6553f1004b282b5a930dd2f5
+ok   isValidObjectId(42) -> true
+

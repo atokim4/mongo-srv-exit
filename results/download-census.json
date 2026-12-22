@@ -1,0 +1,111 @@
+{
+  "total": 9020128,
+  "buckets": {
+    "vulnerable": 5788099,
+    "fixed": 3140545,
+    "below_range": 87814,
+    "no_driver": 3670
+  },
+  "share": {
+    "vulnerable": "64.2%",
+    "fixed": "34.8%",
+    "below_range": "1.0%",
+    "no_driver": "0.0%"
+  },
+  "byMajor": {
+    "0": {
+      "vulnerable": 0,
+      "fixed": 0,
+      "below_range": 0,
+      "no_driver": 135
+    },
+    "1": {
+      "vulnerable": 0,
+      "fixed": 0,
+      "below_range": 0,
+      "no_driver": 1780
+    },
+    "2": {
+      "vulnerable": 0,
+      "fixed": 0,
+      "below_range": 686,
+      "no_driver": 1714
+    },
+    "3": {
+      "vulnerable": 0,
+      "fixed": 0,
+      "below_range": 6661,
+      "no_driver": 41
+    },
+    "4": {
+      "vulnerable": 0,
+      "fixed": 0,
+      "below_range": 48934,
+      "no_driver": 0
+    },
+    "5": {
+      "vulnerable": 303438,
+      "fixed": 0,
+      "below_range": 31533,
+      "no_driver": 0
+    },
+    "6": {
+      "vulnerable": 674556,
+      "fixed": 0,
+      "below_range": 0,
+      "no_driver": 0
+    },
+    "7": {
+      "vulnerable": 552513,
+      "fixed": 0,
+      "below_range": 0,
+      "no_driver": 0
+    },
+    "8": {
+      "vulnerable": 3241210,
+      "fixed": 0,
+      "below_range": 0,
+      "no_driver": 0
+    },
+    "9": {
+      "vulnerable": 1016382,
+      "fixed": 3140545,
+      "below_range": 0,
+      "no_driver": 0
+    }
+  },
+  "topResolvedDrivers": [
+    [
+      "6.20.0",
+      2544597
+    ],
+    [
+      "7.9.1",
+      2417163
+    ],
+    [
+      "7.8.0",
+      723382
+    ],
+    [
+      "4.17.2",
+      493983
+    ],
+    [
+      "5.9.2",
+      475145
+    ],
+    [
+      "7.7.0",
+      265363
+    ],
+    [
+      "7.2.0",
+      213977
+    ],
+    [
+      "7.5.0",
+      192450
+    ]
+  ]
+}

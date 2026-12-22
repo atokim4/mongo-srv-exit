@@ -1,0 +1,47 @@
+{
+  "name": "mongo-srv-exit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "devDependencies": {
+    "@types/dns2": "3.1.1",
+    "@types/node": "^22.20.8",
+    "@types/semver": "7.8.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  },
+  "dependencies": {
+    "dns2": "3.1.1",
+    "mongodb-620": "npm:mongodb@6.20.0",
+    "mongodb-622": "npm:mongodb@6.22.0",
+    "mongodb-7101": "npm:mongodb@7.10.1",
+    "mongodb-770": "npm:mongodb@7.7.0",
+    "mongodb-780": "npm:mongodb@7.8.0",
+    "mongodb-800": "npm:mongodb@8.0.0",
+    "mongodb-memory-server": "12.1.0",
+    "mongoose-8": "npm:mongoose@8.24.15",
+    "mongoose-9": "npm:mongoose@9.13.6",
+    "semver": "7.8.6",
+    "ts-morph": "29.0.1",
+    "yaml": "2.9.1"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "typecheck": "tsc --noEmit -p .",
+    "test": "vitest run",
+    "srv-repro": "tsx src/repro/cli.ts --json results/repro.json",
+    "doctor": "tsx src/doctor/cli.ts",
+    "codemod": "tsx src/codemod/cli.ts"
+  },
+  "description": "Measured exit from GHSA-qmhq-mh7j-xr7c (mongodb+srv redirect) for Mongoose 8 apps: localhost repro, doctor CLI, override suite results, Mongoose 8->9 codemod",
+  "bin": {
+    "mongo-srv-doctor": "dist/doctor/cli.js",
+    "srv-repro": "dist/repro/cli.js",
+    "mongoose9-codemod": "dist/codemod/cli.js"
+  }
+}

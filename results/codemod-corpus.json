@@ -1,0 +1,842 @@
+{
+  "generated": "2026-12-22T16:38:22.766Z",
+  "repos": 72,
+  "reposWithChanges": 25,
+  "reposWithPreNextFix": 24,
+  "reposWithPreNextManual": 1,
+  "fixed": {
+    "pre-next": 64,
+    "update-pipeline": 7,
+    "filterquery-type": 3
+  },
+  "manual": {
+    "node-engine": 24,
+    "subdoc-deleteone": 8,
+    "schematype-caster": 3,
+    "pre-next": 2
+  },
+  "newParseErrors": 0,
+  "notIdempotent": 0,
+  "rows": [
+    {
+      "repo": "mandandi3497/TestExpress",
+      "sha": "a3b93e018e1494308a464bae466f4b841d16dfd6",
+      "files": 6,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "alexmita04/next-cinema-api",
+      "sha": "7e4ece892be76f42d222c71a67ee4b94bcd6d943",
+      "files": 31,
+      "changedFiles": 2,
+      "fixed": {
+        "pre-next": 2
+      },
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Hpb52brstz/gym-api",
+      "sha": "2251fcd17f6a5b4ba05a610380afc6c4b76752a9",
+      "files": 17,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "EdwarSuarezQ/task-manager-backend",
+      "sha": "17d7021555f10887a478aaec7c6a58dc19f4f1a9",
+      "files": 20,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "erasmosoares/sample-node",
+      "sha": "cb11eaf04d5746b258495de5f7fd5c0839644f84",
+      "files": 22,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 2
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "KnockoutCoder/multi-seller-marketplace",
+      "sha": "f0a96d181125a6de5feb856eb8f0ca2da73f01a2",
+      "files": 26,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "IamSarojtmg/mongodb-api",
+      "sha": "39abb27e89e421fefac1ba56b3862756de38a262",
+      "files": 8,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "avjx/api-users",
+      "sha": "eea2db7b7a3717737ab471fe762205c436dd0fd0",
+      "files": 11,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "eliedvp/rest-api",
+      "sha": "5f4e173c4fe32cd273ed2def56904bba0986c3b1",
+      "files": 3,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "guilhermeprates2258/taskflow-api",
+      "sha": "e44916669b99a3c317f587483c57c4c58ae42a94",
+      "files": 22,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "nklyy/training_library_api",
+      "sha": "ea8c654d86c23cbbea231b29289d3155851437bb",
+      "files": 8,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "liz-scudeller/APIAuthRBAC",
+      "sha": "ffaa75182142bf7e0da59f038e048d63954698b3",
+      "files": 10,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "FulbertDev-AI/api-traktivo",
+      "sha": "cf4115bcfcf6efa5983562b5617251c797081353",
+      "files": 54,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "priyankalamsal/coworking-booking-api",
+      "sha": "b4c409c32a31d3737275c05215095096c706d441",
+      "files": 17,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Kornetas/api-forge",
+      "sha": "349559c4bd42632b1b9041b67bb76e52c08a4bb7",
+      "files": 12,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "AlinaZolotavina/znac-api",
+      "sha": "dd70a9201db93da86c1517756c6302f3592eb36b",
+      "files": 116,
+      "changedFiles": 3,
+      "fixed": {
+        "pre-next": 2,
+        "update-pipeline": 1
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "techabhiii03/online-quiz-backend",
+      "sha": "dd003e0dc3d494ca6d1a009be9f90a06474684b1",
+      "files": 34,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Khanos/khanos.backend",
+      "sha": "5c50988403fdaa7e3c600b0f01c849dba961b197",
+      "files": 58,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "VIPK-GUPTA1827/taskovia-api",
+      "sha": "dda5c2256ef702dd92e50753d08d9407540cdc8c",
+      "files": 15,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "miARTre/taskapp",
+      "sha": "0962562295312dfd3b1d3658ef84614f34917b21",
+      "files": 21,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 2
+      },
+      "manual": {
+        "subdoc-deleteone": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "OyinDee/Icrochet",
+      "sha": "1029e1deb8b54fc86fbdd9b6989e1a45918a9bd2",
+      "files": 104,
+      "changedFiles": 6,
+      "fixed": {
+        "pre-next": 12
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "BOXPREMIER/boxpremier-server",
+      "sha": "2ce779588b03efc1c57f141f43ed0ac792f78bf8",
+      "files": 46,
+      "changedFiles": 2,
+      "fixed": {
+        "pre-next": 2
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "NicolasQuirogaweb/niv0web-backend",
+      "sha": "af56e78f2264d526ef045ec51a736fc9f6e4a8fc",
+      "files": 58,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "nklyy/training_simple_api",
+      "sha": "2518ce85a41e8990434f3bab0ce8d892874b4745",
+      "files": 11,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "EdwarSuarezQ/SGTM-BackEnd",
+      "sha": "25450ef6d471ce619fc0e8a770aa8424ebf0eacf",
+      "files": 54,
+      "changedFiles": 7,
+      "fixed": {
+        "pre-next": 7
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "anasgamerX/Face-took",
+      "sha": "a04599a55d7cc2676be4ab8263c83ce752b89815",
+      "files": 89,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "vximoraes/comunicacao-escolar-api",
+      "sha": "f1ce990296d039dceed5cf62854ace0e1b631a3f",
+      "files": 227,
+      "changedFiles": 2,
+      "fixed": {
+        "pre-next": 2
+      },
+      "manual": {
+        "schematype-caster": 3
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "bankah-junior/auth-backend",
+      "sha": "716f09dc6d8bce5efc1298ffd762947630f84271",
+      "files": 16,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "madhavxchaturvedi/Finance-Data-Processing",
+      "sha": "16aa5cc269b166e01a890f4302769e94cf666b4f",
+      "files": 28,
+      "changedFiles": 2,
+      "fixed": {
+        "pre-next": 2
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Rohozhnyi-Illia/TaskMaster-backend",
+      "sha": "157ed176f8f40f6f326cc847c7655beacc78daea",
+      "files": 41,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Kartik8Dwivedi/Mathongo-Task",
+      "sha": "06aaa0361f61ab023d630ae2313fa8af0b6d90a9",
+      "files": 22,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Hashtagsmile/nodejs-crud-api",
+      "sha": "f14e7cc957fcec620bdc3bc083d1b691825dda18",
+      "files": 3,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "lauzw22-mt124/campus-equipment-loan-manager",
+      "sha": "1ddd887176e5e3fd059e6f0e06906c4f4243eef0",
+      "files": 18,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "BALAJINANI18/CodeAlpha_Restaurant-Management-System",
+      "sha": "4ce0b244c54226f7260808372854b538400ddd09",
+      "files": 11,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "TH1NA/connect-notes-api-mongodb-mongoose",
+      "sha": "b589156150492fdcc205917913110ce9e576ee2c",
+      "files": 4,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "hewidyy/personal-expense-tracker-api",
+      "sha": "216c8462b3ec20444c5a5bd2e832ae48106d48ae",
+      "files": 9,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "AntonyOspino/restful-talent-api",
+      "sha": "ffa471e52f232631483fcf344ebace2435f713e7",
+      "files": 6,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "sarangpachari/e-commerce-riolabz",
+      "sha": "2bb15ca236cd94f46e1999155126f8ca9c103ba7",
+      "files": 23,
+      "changedFiles": 2,
+      "fixed": {
+        "pre-next": 2
+      },
+      "manual": {
+        "node-engine": 2
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "esmahcn/rest-api-checkpoint",
+      "sha": "f6bd0cfbf1bf821b9dfee23581673672bfa91c8e",
+      "files": 2,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "BellaZubby/rest-api-checkpoint",
+      "sha": "5863f516041b1e4e286245bce174a4110d22213b",
+      "files": 4,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "rahulk030/product-catalog-api",
+      "sha": "2e0a93d7c820c3296c4f939e8e12aa659e019b60",
+      "files": 11,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "MuhammadMujeebUrRehman2003/RestfulApi-CRUD-App",
+      "sha": "8a5c57111131b6248da3f2c9e8af37cc4a0cc732",
+      "files": 3,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "ndoreste/nosql-movies-api",
+      "sha": "b9a4414f047ce7a497d60ee81a1c88cba17bf088",
+      "files": 19,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Abdul-Sattar1/student-management-api",
+      "sha": "2279ef283ece6387210c45954e4cd274e92d9ab0",
+      "files": 3,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "ArushAwasthi-ctrl/User-Management-REST-API",
+      "sha": "ae5a0db22370f70a67cce5a57c1faaaea788b338",
+      "files": 6,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "nourjalajel7/task-manager-api",
+      "sha": "07f589b3a66f23988d2a249814a2a329fb9ce72f",
+      "files": 12,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Selva-3003/express-mongo-crud",
+      "sha": "78ab290cde6e8dab7a22629fbafb423059741895",
+      "files": 1,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "RaviRai75/BackendEcommerce",
+      "sha": "644b60951270251c18f3ec5e51cd4ea48fcddca3",
+      "files": 299,
+      "changedFiles": 9,
+      "fixed": {
+        "update-pipeline": 6,
+        "pre-next": 6
+      },
+      "manual": {
+        "subdoc-deleteone": 7,
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Eslamsaeed880/Fitness-API",
+      "sha": "16973a29f8e246aff4721a974156e56f18b29551",
+      "files": 94,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Arpit-Works/Get-Youtube-Subscribers",
+      "sha": "01cc8589e2c3606b6eb6ce4a435061effc2e4dac",
+      "files": 8,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 2
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Diksha242/hotel-management-api",
+      "sha": "79863f5987724215ae8feac8d14f197e6958882c",
+      "files": 6,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "LevSara/tinyUrl",
+      "sha": "8326e00585732110a8f5922164922aac1d546aa3",
+      "files": 16,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Bekmuhammad-Devoloper/WareHouse",
+      "sha": "e223524b8441b8057b59a2535551668713c95eba",
+      "files": 44,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "yvesseraphin/School-MIS",
+      "sha": "04cdfe2488726fdd2c0b8e38a2b061dc06bc974b",
+      "files": 37,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "EmmanuelLefevre/ArtiWave",
+      "sha": "586863258a1eaba14dba0c6b349667e9a8c305b5",
+      "files": 77,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 2
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "BishoySedra/ChatSphere_Backend",
+      "sha": "451f5852980afb609d21f8f8b74d9bfd6ebf98a8",
+      "files": 43,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "UltimateProdigy/blogging-api",
+      "sha": "cddb1fc53ce3cc06d946cb9569950b93ce2d7752",
+      "files": 21,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "pre-next": 2
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "ARAVINDKARATE/note-taking-api",
+      "sha": "afd1b29a7dcdbc36104753e14532c7ac94aae2eb",
+      "files": 6,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "jbwp-eu/jsx.book-store.com.pl",
+      "sha": "cde58d3bb8c2dd21858a893433d8755cfeaaea6f",
+      "files": 134,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Matiaseq84/Aprender-",
+      "sha": "bf7025c46d85a4535ec2e0faafcd6557e1e2e691",
+      "files": 25,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Gustrack/shipnow",
+      "sha": "9d5674b09576bfc941247e942fd4ad7ccd49e5e2",
+      "files": 53,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "BCIamLong/booking-api",
+      "sha": "c5feb743ebc664d6c253abfe9a2f5faff47fc879",
+      "files": 123,
+      "changedFiles": 8,
+      "fixed": {
+        "filterquery-type": 2,
+        "pre-next": 10
+      },
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "salimkh25/movie-reviews-api",
+      "sha": "25824932be7aa001400c72e5757a122852852a57",
+      "files": 82,
+      "changedFiles": 1,
+      "fixed": {
+        "filterquery-type": 1
+      },
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "dixiedream/expressjs",
+      "sha": "373fbf807179fa9a12b43014da989c2d848a9ac9",
+      "files": 42,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "HugoVS26/mydebts-backend",
+      "sha": "03551e4654c4c39e341786cef1d838f3752ac838",
+      "files": 78,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 2
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "matheusAI/server-ts",
+      "sha": "40db701135e5191b78c7d84690b7a66d5c373f95",
+      "files": 10,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "muhsintt777/auth-server",
+      "sha": "aceacefeb2de269fb75f53c43836960a2c78f641",
+      "files": 32,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "HugoVS26/inkventory-back",
+      "sha": "083410ab0327c65e2f16cffe0f67902b0b4c9a30",
+      "files": 35,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "maleeshagimshan98/infinite-node-application",
+      "sha": "2b8a36226b268a59f58e581934264ecc521912dc",
+      "files": 209,
+      "changedFiles": 0,
+      "fixed": {},
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "muhsintt777/insta-server",
+      "sha": "b53311eb3b2544ba750735a0edc16f515bf23160",
+      "files": 66,
+      "changedFiles": 2,
+      "fixed": {
+        "pre-next": 2
+      },
+      "manual": {},
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Chi-G/Quill",
+      "sha": "f0413354260340f68b64e5bb669f56bd59b099d8",
+      "files": 64,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    },
+    {
+      "repo": "Piyussh-22/SafelyRest-Backend",
+      "sha": "b767e83c089df2ccea155d9a6f735e04ce40a326",
+      "files": 38,
+      "changedFiles": 1,
+      "fixed": {
+        "pre-next": 1
+      },
+      "manual": {
+        "node-engine": 1
+      },
+      "newParseErrors": 0,
+      "notIdempotent": 0
+    }
+  ]
+}

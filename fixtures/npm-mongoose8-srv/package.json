@@ -1,0 +1,2 @@
+{ "name": "fixture-npm-mongoose8-srv", "private": true, "version": "1.0.0", "engines": { "node": ">=18" },
+  "dependencies": { "express": "4.21.2", "mongoose": "8.24.15" } }

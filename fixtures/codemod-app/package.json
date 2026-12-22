@@ -1,0 +1,7 @@
+{
+  "name": "codemod-app-fixture",
+  "private": true,
+  "description": "Sample Express-style data layer written for Mongoose 8 (fixture for mongoose9-codemod behaviour tests)",
+  "engines": { "node": ">=18" },
+  "dependencies": { "mongoose": "8.24.15" }
+}

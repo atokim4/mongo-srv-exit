@@ -1,0 +1,115 @@
+{
+  "before8": {
+    "mongoose": "8",
+    "hashedOnCreate": true,
+    "noRehashWhenUnchanged": true,
+    "forbidden": {
+      "error": "name is forbidden"
+    },
+    "localsProblem": {
+      "error": "locals problem"
+    },
+    "falsyProblem": {
+      "ok": "saved"
+    },
+    "addTag": {
+      "ok": [
+        "x"
+      ]
+    },
+    "rename": {
+      "ok": "Bob!"
+    },
+    "softDelete": {
+      "ok": true
+    },
+    "visibleCount": 2
+  },
+  "before9": {
+    "crashed": "skipOriginalStackTraces: \"skipOriginalStackTraces\" is not a valid option to set"
+  },
+  "after9": {
+    "mongoose": "9",
+    "hashedOnCreate": true,
+    "noRehashWhenUnchanged": true,
+    "forbidden": {
+      "error": "name is forbidden"
+    },
+    "localsProblem": {
+      "error": "locals problem"
+    },
+    "falsyProblem": {
+      "ok": "saved"
+    },
+    "addTag": {
+      "ok": [
+        "x"
+      ]
+    },
+    "rename": {
+      "ok": "Bob!"
+    },
+    "softDelete": {
+      "ok": true
+    },
+    "visibleCount": 2
+  },
+  "after8": {
+    "mongoose": "8",
+    "hashedOnCreate": true,
+    "noRehashWhenUnchanged": true,
+    "forbidden": {
+      "error": "name is forbidden"
+    },
+    "localsProblem": {
+      "error": "locals problem"
+    },
+    "falsyProblem": {
+      "ok": "saved"
+    },
+    "addTag": {
+      "ok": [
+        "x"
+      ]
+    },
+    "rename": {
+      "ok": "Bob!"
+    },
+    "softDelete": {
+      "ok": true
+    },
+    "visibleCount": 2
+  },
+  "ablation": {
+    "without pre-next": {
+      "crashed": "next is not a function"
+    },
+    "without update-pipeline": {
+      "mongoose": "9",
+      "hashedOnCreate": true,
+      "noRehashWhenUnchanged": true,
+      "forbidden": {
+        "error": "name is forbidden"
+      },
+      "localsProblem": {
+        "error": "locals problem"
+      },
+      "falsyProblem": {
+        "ok": "saved"
+      },
+      "addTag": {
+        "error": "Cannot pass an array to query updates unless the `updatePipeline` option is set."
+      },
+      "rename": {
+        "error": "Cannot pass an array to query updates unless the `updatePipeline` option is set."
+      },
+      "softDelete": {
+        "error": "Cannot pass an array to query updates unless the `updatePipeline` option is set."
+      },
+      "visibleCount": 2
+    },
+    "without skip-original-stack-traces": {
+      "crashed": "skipOriginalStackTraces: \"skipOriginalStackTraces\" is not a valid option to set"
+    }
+  }
+}

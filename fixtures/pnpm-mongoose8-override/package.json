@@ -1,0 +1,1 @@
+{"name":"pnpm","private":true,"version":"1.0.0","dependencies":{"mongoose":"8.24.15"},"pnpm":{"overrides":{"mongoose>mongodb":"7.10.1","mongoose>bson":"7.4.0"}}}

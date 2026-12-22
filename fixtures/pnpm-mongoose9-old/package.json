@@ -1,0 +1,2 @@
+{ "name": "fixture-pnpm-mongoose9-old", "private": true, "version": "1.0.0", "engines": { "node": ">=20.19" },
+  "dependencies": { "mongoose": "9.5.0" } }
